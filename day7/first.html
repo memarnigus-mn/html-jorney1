@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>day7</title>
+    </head>
+    <body>
+        <h1>Day7</h1>
+        <h2>blockquote</h2>
+        <blockquote cite="https://www.memar@gmail.com">
+            The best way to predict the future is to create it.
+        </blockquote>
+        <h3>Showing the author </h3>
+        <p>To show the author use figure element.</p>
+        <figure>
+            <blockquote>
+                The best way to predict the future is to create it.
+            </blockquote>
+            <figcaption>
+                Memar nigus, <cite>future book</cite>
+            </figcaption>
+        </figure>
+        <h2>figure and figcaption </h2>
+        <p>used to write related idea/paragraph/.</p>
+        <figure>
+            <pre>
+                <code> 
+                    cout&lt;&lt;"enter two number"&lt;&lt;endl;
+                    int x,y;
+                    cin&gt;&gt;x&gt;&gt;y;
+                    coute&lt;&lt;x+y;
+                </code>
+            </pre>
+            <figcaption>
+                this is cpp code used to add two number 
+            </figcaption>
+        </figure>
+        <h3>For image</h3>
+        <figure>
+            <img src="../day3/hello-web/img/me.jpg" alt="this is memar photo" height="400">
+            <figcaption>
+                this is my photo take at <time datetime="2023-04-20">appril 20,2023</time>
+            </figcaption>
+        </figure>
+        <h2>Orederd list detail</h2>
+        <h3>Use start attribuet</h3>
+        <p>It specifies starer point.</p>
+        <ol start="4">
+            <li>Memar</li>
+            <li>Nigus</li>
+            <li>Temesgen</li>
+        </ol>
+        <h3>reversed attribute</h3>
+        <p>It is used to count reversly.</p>
+        <ol start="9" reversed>
+            <li>Memar</li>
+            <li>Nigus</li>
+            <li>Temesgen</li>
+        </ol>
+        <h3>Type attribuet</h3>
+        <p>It used to specify type e.g no.,roman no.,lower case and upper case letter</p>
+        <h4>use lower case.</h4>
+        <ol type="a">
+            <li>Memar</li>
+            <li>Nigus</li>
+        </ol>
+        <h4>use upper case</h4>
+        <ol type="A">
+            <li>Memar</li>
+            <li>Nigus</li>
+        </ol>
+        <h4>use uper case roman number</h4>
+        <ol type="I">
+            <li>Memar</li>
+            <li>Nigus</li>
+        </ol>
+        <h4>lower case roman number</h4>
+        <ol type="i">
+            <li>Memar</li>
+            <li>Nigus</li>
+        </ol>
+        <h3>use value attribuet.</h3>
+        <p>it is used to custom or jump sequence</p>
+        <ol>
+            <li>Memar</li>
+            <li>Nigus</li>
+            <li value="10">Nenet</li>
+            <li value="4">Tsebelu</li>
+            <li>Lemlem</li>
+        </ol>
+        <h2>Nested list</h2>
+        <p>we can us mixed nested list</p>
+        <ol>
+            <li>Website development
+                <ul>
+                    <li>HTML</li>
+                    <li>Css</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+            <li>Graphics</li>
+            <li>Forex trading</li>
+        </ol>
+        <h2>Description list</h2>
+        <p>Desplay term and describe that term.</p>
+        <pre><code>
+            &lt;dl&gt; ...&lt;/dl&gt; description list (main body).
+            &lt;dt&gt;...&lt;/dt&gt; description term (used to write term).
+            &lt;dd&gt;...&lt;/dd&gt; description detail (used to describe term)
+        </code></pre>
+        <p>We can use multiple term or description.</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>Used to build structure of website.</dd>
+        </dl>
+        <p><mark>Note:</mark> We cane use nested for description list. but only in dd</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>
+                <ul>
+                    <li>stands hyper text markup languege.</li>
+                    <li>Used to write stracture of website.</li>
+                </ul>
+            </dd>
+        </dl>
+    </body>
+
+</html>
